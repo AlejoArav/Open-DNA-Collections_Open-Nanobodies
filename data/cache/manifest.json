@@ -2,8 +2,8 @@
   "schema_version": "1.0.0",
   "source_repo": "Reclone-org/Open-DNA-Collections",
   "source_branch": "main",
-  "source_commit": "99b0a47ec0830237cb22ef01b32982856fe9af16",
-  "generated_at": "2026-12-09T17:57:09.298591+00:00",
+  "source_commit": "3ce023a02de91b9430b4c194fc2e6aed1678683f",
+  "generated_at": "2026-12-10T19:44:51.834610+00:00",
   "files": [
     {
       "path": "data/cache/snapshots/50d36181140cf443eb061dc45284781b119fe40019bab689114fbf1f3c1eb00d/main.parquet",
@@ -38,7 +38,7 @@
   ],
   "sequence_source": {
     "source": "local-checkout",
-    "commit": "a1d37eceff8bec4cddcfef689633c92f2913e26c"
+    "commit": "54d77f230e000d52ae41706f02e347fa8388852d"
   },
   "counts": {
     "main_rows": 337,
